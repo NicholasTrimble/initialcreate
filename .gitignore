@@ -1,0 +1,74 @@
+# ====================================================================
+# Visual Studio & .NET Build Artifacts
+# ====================================================================
+# Compiled source code
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ====================================================================
+# .NET Core & Modern .NET Artifacts
+# ====================================================================
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ====================================================================
+# Package Manager Cache & Dependencies (NuGet)
+# ====================================================================
+# Restored packages folders
+**/packages/*
+!**/packages/repositories.config
+**/Paket.Restore.targets
+
+# Paket dependency manager
+.paket/
+
+# ====================================================================
+# User-Specific and IDE Files (Visual Studio & VS Code)
+# ====================================================================
+# Visual Studio user settings and caches
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 2015+ hidden options directory
+.vs/
+
+# VS Code directory (keep extensions config if desired, ignore workspace workspace settings)
+.vscode/
+!.vscode/extensions.json
+
+# Rider / JetBrains IDE project settings
+.idea/
+*.sln.iml
+
+# ====================================================================
+# Secrets, Environment, and Database Files
+# ====================================================================
+# App secrets and environment configurations
+.env
+*.env.local
+appsettings.Development.json
+appsettings.local.json
+
+# Local SQL Database files
+*.mdf
+*.ldf
+*.sdf
+
+# ====================================================================
+# Operating System files
+# ====================================================================
+.DS_Store
+Thumbs.db
